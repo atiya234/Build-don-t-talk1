@@ -1,0 +1,206 @@
+body , html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.hero {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  text-align: center;
+  color: #e6e2eb;
+  padding: 30px 50px;
+  border-radius: 12px;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.7rem;
+  margin-bottom: 2rem;
+}
+.book-section {
+  padding: 50px 20px;
+  background:#354f52;
+  border-radius: 12px;
+}
+
+.book-section h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.book-section p {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  color: #333;
+}
+.book-section img {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.book-section img:hover {
+    transform: scale(1.05);
+}
+.book-section {
+  background:#0a3e45;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.book-section h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.book-section h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #333;
+}
+
+.book-section p {
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #555;
+}
+
+.book-section blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 300;
+  border-left: 4px solid#0a3e45;
+  padding-left: 15px;
+  color: #444;
+}
+.about-author{
+  background:#0a3e45;
+
+}
+.about-author h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+.about-author p{
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 20px;
+}
+.bestseller{
+    background: #354f52;
+}
+.bestseller h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+.bestseller p{
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 20px;
+}
+.reviews{
+  background:#0a3e45; 
+}
+.reviews h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+.reviews p{
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 20px;
+}
+.reviews footer{
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.key-takeaways{
+  background:#0a3e45;
+}
+.key-takeaways h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+.key-takeaways p{
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.questions{
+  background:#0a3e45;
+  
+}
+.questions h2{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  
+  margin-bottom: 20px;
+}
+.questions p{
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.order{
+  background:#354f52; 
+}
+.order h2{
+  font-size: 2rem;
+}
+.dash-banner{
+  background: #354f52;
+}
